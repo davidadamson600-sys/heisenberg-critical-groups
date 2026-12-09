@@ -1,0 +1,60 @@
+name: Lean verification
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Clean build, axiom audit and kernel replay
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    env:
+      LEAN_NUM_THREADS: '2'
+      REPLAY_JOBS: '2'
+      PYTHONDONTWRITEBYTECODE: '1'
+      LEAN_ABORT_ON_PANIC: '1'
+    steps:
+      - name: Check out sources without stored credentials
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Check sources and release hashes
+        run: |
+          test ! -e .lake
+          python3 -B scripts/preflight.py --hashes
+          python3 -B scripts/examples.py
+      - name: Install Lean from the toolchain pin
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends elan zstd
+          elan toolchain install "$(cat lean-toolchain)"
+          lean --version | grep -F 'version 4.19.0,'
+          lake --version
+      - name: Fetch locked dependencies and check their Git trees
+        run: |
+          lake env lean --version
+          test ! -e .lake/package-overrides.json
+          git diff --exit-code -- lake-manifest.json lean-toolchain lakefile.toml
+          python3 -B scripts/source_trees.py
+      - name: Retrieve Mathlib cache when available
+        run: |
+          python3 -B scripts/cache.py || echo "::warning::Cache unavailable. Lake will build missing dependencies."
+          test ! -e .lake/build/lib/lean/Heisenberg
+      - name: Build and independently elaborate Main and Audit
+        run: python3 -B scripts/verify.py
+      - name: Compare the manuscript and inspect the dependency graph
+        run: python3 -B scripts/supplement.py
+      - name: Replay the logical declarations with the Lean kernel
+        run: lake env python3 -B scripts/replay.py
+      - name: Summarize verified results
+        run: |
+          git diff --exit-code
+          echo '## Lean verification passed' >> "$GITHUB_STEP_SUMMARY"
+          echo 'Fresh build, independent Main elaboration, axiom audit, manuscript checks, dependency inspection and kernel replay passed for this commit.' >> "$GITHUB_STEP_SUMMARY"
+          echo 'See the job logs for the axiom and replay reports. This check makes no claim about peer review or priority.' >> "$GITHUB_STEP_SUMMARY"
