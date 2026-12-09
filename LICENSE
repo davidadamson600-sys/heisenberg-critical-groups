@@ -1,0 +1,19 @@
+Licensing for the Heisenberg Critical Groups Project
+
+The following terms apply only to rights, if any, that the publisher has
+authority to grant or waive. No claim is made to ownership of AI-generated
+material, mathematical facts, or third-party work.
+
+The original Lean files, verification scripts, project configuration and
+continuous integration files are offered under the BSD Zero Clause License
+(SPDX 0BSD). The full terms are in LICENSES/0BSD.txt.
+
+The original manuscript, literature review, documentation, citation metadata
+and original parts of the verification reports are dedicated to the public
+domain under CC0 1.0 Universal (SPDX CC0-1.0), including its fallback license
+where applicable. The full terms are in LICENSES/CC0-1.0.txt.
+
+These terms do not relicense third-party material, including embedded fonts,
+quoted diagnostics, referenced publications, or the separate Lean and Mathlib
+dependencies. Their existing terms remain in force. No rights in names,
+trademarks or endorsements are granted. Citation of this version is welcome.

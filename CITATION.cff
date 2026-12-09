@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Cite the project and version. The project label is a citation identifier. The human publisher organized the experiment and claims no authorship of the mathematical proof."
+title: "The p-primary critical group of a twisted Heisenberg Cayley graph"
+type: software
+authors:
+  - name: "Heisenberg Critical Groups Project"
+version: "1.0.0"
+license: "0BSD"
+abstract: >-
+  A Lean 4 formalization of the p-primary critical group of a family of
+  six-regular Heisenberg Cayley graphs for every prime p at least five.
+  The proof and formalization were developed predominantly by artificial
+  intelligence under human direction. This citation describes the software.
+  Separate terms apply to the manuscript and review.
+keywords:
+  - "critical groups"
+  - "algebraic graph theory"
+  - "Heisenberg groups"
+  - "Lean 4"
+  - "formal verification"
