@@ -1,0 +1,21 @@
+Reduced presentation at p=5, t=0 gives (19, 7, 2).
+Reduced presentation at p=5, t=1 gives (19, 7, 2).
+Reduced presentation at p=5, t=2 gives (13, 15, 2).
+Reduced presentation at p=5, t=3 gives (19, 7, 2).
+Reduced presentation at p=5, t=4 gives (13, 15, 2).
+Reduced presentation at p=7, t=0 gives (41, 3, 10).
+Reduced presentation at p=7, t=1 gives (41, 3, 10).
+Reduced presentation at p=7, t=2 gives (41, 3, 10).
+Reduced presentation at p=7, t=3 gives (41, 3, 10).
+Reduced presentation at p=7, t=4 gives (41, 3, 10).
+Reduced presentation at p=7, t=5 gives (41, 3, 10).
+Reduced presentation at p=7, t=6 gives (41, 3, 10).
+Transfer at p=5, t=0 and its reflection gives (2, 80, 6).
+Transfer at p=5, t=2 and its reflection gives (0, 100, 8).
+Transfer at p=5, t=3 and its reflection gives (2, 40, 6).
+Transfer at p=7, t=0 and its reflection gives (2, 329, 8).
+Transfer at p=7, t=2 and its reflection gives (2, 210, 8).
+Transfer at p=7, t=3 and its reflection gives (2, 21, 8).
+Transfer at p=7, t=4 and its reflection gives (2, 105, 8).
+Transfer at p=19, t=4 and its reflection gives (6, 4427, 24).
+All 12 small groups and all eight transfer rows match.

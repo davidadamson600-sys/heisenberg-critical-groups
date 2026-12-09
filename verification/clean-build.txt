@@ -1,0 +1,357 @@
+✔ [1605/1703] Built Heisenberg.AbelianResidue
+✔ [1661/1784] Built Heisenberg.Graph
+✔ [1732/1785] Built Heisenberg.TorsionCounts
+✔ [1735/1787] Built Heisenberg.Lattice
+⚠ [1768/1844] Built Heisenberg.Arithmetic
+warning: ././././Heisenberg/Arithmetic.lean:62:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././Heisenberg/Arithmetic.lean:66:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././Heisenberg/Arithmetic.lean:67:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [1769/1844] Built Heisenberg.Filtration
+✔ [1770/1844] Built Heisenberg.Primary
+✔ [1773/1844] Built Heisenberg.AbelianShift
+✔ [1775/1844] Built Heisenberg.GridAlgebra
+✔ [1776/1844] Built Heisenberg.RankExtension
+✔ [1777/1844] Built Heisenberg.QuadraticField
+✔ [1778/1844] Built Heisenberg.InvariantFactors
+✔ [1779/1847] Built Heisenberg.Splitting
+✔ [1780/1847] Built Heisenberg.BranchBounds
+✔ [1781/1847] Built Heisenberg.GridBase
+✔ [1782/1847] Built Heisenberg.Oscillator
+✔ [1783/1850] Built Heisenberg.PrimaryOrder
+✔ [1784/1850] Built Heisenberg.Ladder
+✔ [1786/1850] Built Heisenberg.Annihilator
+✔ [1788/1853] Built Heisenberg.Neighbors
+✔ [1790/1853] Built Heisenberg.Abelian
+✔ [1791/1853] Built Heisenberg.ScaledGrid
+✔ [1792/1857] Built Heisenberg.RankSurjection
+✔ [1796/1857] Built Heisenberg.AbelianLattice
+✔ [1798/1861] Built Heisenberg.Fourier
+⚠ [1801/1861] Built Heisenberg.Connectivity
+warning: ././././Heisenberg/Connectivity.lean:24:19: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [1802/1861] Built Heisenberg.Green
+warning: ././././Heisenberg/Green.lean:37:0: automatically included section variable(s) unused in theorem 'Heisenberg.lapValue_sixTerm':
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [1803/1861] Built Heisenberg.GridNodes
+✔ [1807/1861] Built Heisenberg.GraphCoords
+✔ [1808/1861] Built Heisenberg.FourierPairing
+✔ [1809/1861] Built Heisenberg.LadderPairing
+✔ [1810/1861] Built Heisenberg.GraphOrder
+✔ [1813/1861] Built Heisenberg.CyclotomicTrace
+✔ [1814/1861] Built Heisenberg.GreenLayer
+✔ [1815/1861] Built Heisenberg.CentralDifferences
+✔ [1816/1861] Built Heisenberg.ScaledCoefficients
+✔ [1817/1862] Built Heisenberg.Kirchhoff
+✔ [1819/1862] Built Heisenberg.FilteredSymbol
+⚠ [1820/1870] Built Heisenberg.IntegralLayers
+warning: ././././Heisenberg/IntegralLayers.lean:38:8: automatically included section variable(s) unused in theorem '_private.Heisenberg.IntegralLayers.0.Heisenberg.IntegralLayers.image_card_aux':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [1823/1870] Built Heisenberg.InversePairing
+✔ [1825/1900] Built Heisenberg.IntegralSplitting
+✔ [1840/1900] Built Heisenberg.AbelianSymbol
+✔ [1843/1903] Built Heisenberg.AbelianValuation
+✔ [1846/1903] Built Heisenberg.TruncatedBCH
+⚠ [1847/1905] Built Heisenberg.MiddleLayer
+warning: ././././Heisenberg/MiddleLayer.lean:53:8: automatically included section variable(s) unused in theorem '_private.Heisenberg.MiddleLayer.0.Heisenberg.IntegralLayers.lattice_dvd':
+  [DecidableEq ι]
+  hp
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] hp in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././Heisenberg/MiddleLayer.lean:64:8: automatically included section variable(s) unused in theorem '_private.Heisenberg.MiddleLayer.0.Heisenberg.IntegralLayers.cancel_p':
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././Heisenberg/MiddleLayer.lean:143:8: automatically included section variable(s) unused in theorem '_private.Heisenberg.MiddleLayer.0.Heisenberg.IntegralLayers.reduce_action':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././Heisenberg/MiddleLayer.lean:148:8: automatically included section variable(s) unused in theorem '_private.Heisenberg.MiddleLayer.0.Heisenberg.IntegralLayers.reduce_surjective':
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [1848/1905] Built Heisenberg.GridPrecision
+✔ [1850/1905] Built Heisenberg.BranchCoisotropy
+⚠ [1852/1905] Built Heisenberg.AbelianMiddle
+warning: ././././Heisenberg/AbelianMiddle.lean:24:8: automatically included section variable(s) unused in theorem '_private.Heisenberg.AbelianMiddle.0.Heisenberg.AbelianPairing.reduce_surjective':
+  hp
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hp in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [1853/1905] Built Heisenberg.GridParameter
+✔ [1856/1935] Built Heisenberg.DividedExp
+✔ [2065/2297] Built Heisenberg.SpectralLattice
+✔ [2292/2453] Built Heisenberg.AbelianPairing
+✔ [2293/2453] Built Heisenberg.GridQuotients
+✔ [2294/2453] Built Heisenberg.CyclicGrid
+✔ [2295/2453] Built Heisenberg.JetMinor
+✔ [2296/2453] Built Heisenberg.TreeProduct
+✔ [2297/2453] Built Heisenberg.FourierSums
+⚠ [2298/2453] Built Heisenberg.CyclotomicDescent
+warning: ././././Heisenberg/CyclotomicDescent.lean:19:0: automatically included section variable(s) unused in theorem 'Heisenberg.CyclotomicDescent.zero':
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././Heisenberg/CyclotomicDescent.lean:21:0: automatically included section variable(s) unused in theorem 'Heisenberg.CyclotomicDescent.Vanishes.add':
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././Heisenberg/CyclotomicDescent.lean:66:0: automatically included section variable(s) unused in theorem 'Heisenberg.CyclotomicDescent.of_numerator':
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2299/2453] Built Heisenberg.TruncatedCosh
+✔ [2300/2453] Built Heisenberg.Perturbation
+✔ [2301/2453] Built Heisenberg.CentralRank
+✔ [2302/2453] Built Heisenberg.Twist
+ℹ [2303/2453] Built Heisenberg.GraphPresentation
+info: ././././Heisenberg/GraphPresentation.lean:195:2: Try this: ring_nf
+✔ [2304/2453] Built Heisenberg.FiveLayersPacking
+✔ [2305/2453] Built Heisenberg.ResidueKernel
+✔ [2306/2453] Built Heisenberg.NineteenData
+✔ [2307/2453] Built Heisenberg.NineteenTransferPacking
+✔ [2308/2453] Built Heisenberg.NineteenTransferRing
+✔ [2309/2453] Built Heisenberg.SevenLayersPacking
+⚠ [2310/2453] Built Heisenberg.Transfer
+warning: ././././Heisenberg/Transfer.lean:179:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././Heisenberg/Transfer.lean:184:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././Heisenberg/Transfer.lean:188:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././Heisenberg/Transfer.lean:197:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [2311/2453] Built Heisenberg.WeightedElimination
+⚠ [2314/2454] Built Heisenberg.Weyl
+warning: ././././Heisenberg/Weyl.lean:130:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2315/2454] Built Heisenberg.Moments
+warning: ././././Heisenberg/Moments.lean:82:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [2316/2454] Built Heisenberg.AbelianOrbit
+✔ [2317/2454] Built Heisenberg.AbelianDifference
+✔ [2318/2454] Built Heisenberg.GridResidue
+✔ [2319/2454] Built Heisenberg.GridExponential
+✔ [2320/2454] Built Heisenberg.CentralLattice
+✔ [2321/2454] Built Heisenberg.FourierCramer
+✔ [2322/2454] Built Heisenberg.TreeFactors
+✔ [2323/2454] Built Heisenberg.JetEvaluation
+✔ [2324/2454] Built Heisenberg.CenteredBlock
+✔ [2325/2454] Built Heisenberg.Certificates
+✔ [2326/2454] Built Heisenberg.NonlinearPerturbation
+✔ [2327/2454] Built Heisenberg.FiveLayersRaw
+✔ [2328/2454] Built Heisenberg.SplitBoundary
+✔ [2329/2454] Built Heisenberg.SevenData
+✔ [2330/2454] Built Heisenberg.ResidueTransfer
+✔ [2331/2454] Built Heisenberg.HorizontalRank
+✔ [2332/2454] Built Heisenberg.FiveData
+✔ [2333/2454] Built Heisenberg.CyclicCertificates
+✔ [2334/2454] Built Heisenberg.NineteenTransferDifference
+✔ [2335/2454] Built Heisenberg.NineteenTransferRaw
+✔ [2338/2459] Built Heisenberg.SevenLayersRaw
+✔ [2340/2459] Built Heisenberg.PrimaryQuotient
+⚠ [2341/2459] Built Heisenberg.AbelianFourier
+warning: ././././Heisenberg/AbelianFourier.lean:13:0: automatically included section variable(s) unused in theorem 'Heisenberg.AbelianPairing.values_sum':
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././Heisenberg/AbelianFourier.lean:110:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [2342/2459] Built Heisenberg.GridGenerators
+✔ [2343/2459] Built Heisenberg.CentralAdjugate
+✔ [2344/2459] Built Heisenberg.IntegralNumerator
+✔ [2345/2459] Built Heisenberg.RamifiedOrder
+✔ [2346/2459] Built Heisenberg.CentralCharacter
+✔ [2347/2459] Built Heisenberg.GridCenter
+✔ [2348/2459] Built Heisenberg.JetEquations
+✔ [2349/2459] Built Heisenberg.OperatorJet
+✔ [2350/2459] Built Heisenberg.NineteenResidue
+✔ [2351/2459] Built Heisenberg.NineteenSlice0
+✔ [2352/2459] Built Heisenberg.FiveLayersCert3
+✔ [2353/2459] Built Heisenberg.NineteenSlice1
+✔ [2354/2459] Built Heisenberg.FiveLayersCert2
+✔ [2355/2459] Built Heisenberg.Seven
+✔ [2356/2459] Built Heisenberg.SplitMinor
+✔ [2357/2459] Built Heisenberg.ResidueDiagonal
+✔ [2358/2459] Built Heisenberg.Five
+✔ [2359/2459] Built Heisenberg.NineteenSlice3
+✔ [2360/2459] Built Heisenberg.IntegralCoordinates
+✔ [2361/2459] Built Heisenberg.NineteenSlice2
+✔ [2363/2459] Built Heisenberg.SevenLayersCert4
+✔ [2366/2459] Built Heisenberg.SevenLayersCert3
+✔ [2367/2459] Built Heisenberg.AbelianSum
+✔ [2368/2459] Built Heisenberg.NineteenTransferData
+⚠ [2369/2459] Built Heisenberg.CentralIntegral
+warning: ././././Heisenberg/CentralIntegral.lean:20:8: automatically included section variable(s) unused in theorem '_private.Heisenberg.CentralIntegral.0.Heisenberg.CentralIntegral.cast_zero':
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././Heisenberg/CentralIntegral.lean:94:0: automatically included section variable(s) unused in theorem 'Heisenberg.CentralIntegral.depth_bound':
+  hp'
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hp' in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2370/2459] Built Heisenberg.TraceDescent
+✔ [2371/2459] Built Heisenberg.GridSymbols
+✔ [2372/2459] Built Heisenberg.CentralRealization
+✔ [2373/2459] Built Heisenberg.FiveLayersCert0
+✔ [2374/2459] Built Heisenberg.GridSeven
+✔ [2375/2459] Built Heisenberg.EigenJet
+✔ [2376/2459] Built Heisenberg.SevenLayersData
+✔ [2378/2461] Built Heisenberg.FiveLayersData
+✔ [2380/2461] Built Heisenberg.NineteenTop
+✔ [2381/2461] Built Heisenberg.Nineteen
+✔ [2382/2461] Built Heisenberg.SevenLayersCert2
+✔ [2383/2461] Built Heisenberg.WeightedProfile
+✔ [2384/2461] Built Heisenberg.NineteenTransferSlice4
+✔ [2385/2461] Built Heisenberg.SevenLayersCert0
+✔ [2386/2461] Built Heisenberg.NineteenTransferSlice3
+✔ [2387/2461] Built Heisenberg.NineteenTransferSlice2
+✔ [2388/2461] Built Heisenberg.NineteenTransferSlice1
+✔ [2389/2461] Built Heisenberg.AbelianRank
+✔ [2390/2461] Built Heisenberg.GridEigen
+✔ [2392/2461] Built Heisenberg.NineteenTransferSlice0
+✔ [2393/2462] Built Heisenberg.GridTrace
+✔ [2394/2462] Built Heisenberg.GridInitial
+✔ [2397/2463] Built Heisenberg.SevenLayersCheck
+✔ [2398/2463] Built Heisenberg.FiveLayersCheck
+⚠ [2399/2463] Built Heisenberg.SevenLayersReduction
+warning: ././././Heisenberg/SevenLayersReduction.lean:13:8: automatically included section variable(s) unused in theorem '_private.Heisenberg.SevenLayersReduction.0.Heisenberg.Seven.Layers.cast_action':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././Heisenberg/SevenLayersReduction.lean:56:8: automatically included section variable(s) unused in theorem '_private.Heisenberg.SevenLayersReduction.0.Heisenberg.Seven.Layers.killed_mod':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2400/2463] Built Heisenberg.FiveLayersReduction
+warning: ././././Heisenberg/FiveLayersReduction.lean:13:8: automatically included section variable(s) unused in theorem '_private.Heisenberg.FiveLayersReduction.0.Heisenberg.Five.Layers.cast_action':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././Heisenberg/FiveLayersReduction.lean:56:8: automatically included section variable(s) unused in theorem '_private.Heisenberg.FiveLayersReduction.0.Heisenberg.Five.Layers.killed_mod':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2401/2463] Built Heisenberg.GridOrders
+✔ [2403/2463] Built Heisenberg.NineteenLayer
+✔ [2407/2463] Built Heisenberg.SevenLayersVerified
+⚠ [2408/2463] Built Heisenberg.GraphPairings
+warning: ././././Heisenberg/GraphPairings.lean:65:0: automatically included section variable(s) unused in theorem 'Heisenberg.GraphPairings.cast_sum':
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././Heisenberg/GraphPairings.lean:68:0: automatically included section variable(s) unused in theorem 'Heisenberg.GraphPairings.cast_project':
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././Heisenberg/GraphPairings.lean:108:8: automatically included section variable(s) unused in theorem '_private.Heisenberg.GraphPairings.0.Heisenberg.GraphPairings.top_matrix':
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2409/2463] Built Heisenberg.AbelianIntegral
+✔ [2410/2463] Built Heisenberg.FiveLayersVerified
+✔ [2411/2463] Built Heisenberg.JetBridge
+✔ [2412/2468] Built Heisenberg.SevenLayersSmith
+✔ [2413/2468] Built Heisenberg.TreeValuation
+✔ [2414/2468] Built Heisenberg.GridComparison
+⚠ [2415/2468] Built Heisenberg.LastMultiplicity
+warning: ././././Heisenberg/LastMultiplicity.lean:84:89: exponent 501 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+✔ [2416/2468] Built Heisenberg.AbelianGraphLift
+✔ [2418/2468] Built Heisenberg.AbelianBridge
+✔ [2420/2468] Built Heisenberg.NineteenTransferEndpoints
+✔ [2421/2468] Built Heisenberg.AbelianDescent
+✔ [2422/2468] Built Heisenberg.MatrixJet
+✔ [2424/2468] Built Heisenberg.SevenLayersDiagonal
+✔ [2426/2468] Built Heisenberg.GridPolynomial
+✔ [2427/2468] Built Heisenberg.AbelianOperators
+✔ [2428/2468] Built Heisenberg.NineteenTransferBridge
+✔ [2430/2468] Built Heisenberg.BlockDescent
+✔ [2431/2468] Built Heisenberg.CentralTransfer
+✔ [2432/2468] Built Heisenberg.SevenLayers
+✔ [2433/2468] Built Heisenberg.JetDeterminant
+✔ [2434/2468] Built Heisenberg.GridDescent
+✔ [2435/2468] Built Heisenberg.NineteenTransfer
+✔ [2436/2468] Built Heisenberg.FiveLayersSmith
+✔ [2437/2468] Built Heisenberg.RelationDivides
+✔ [2438/2468] Built Heisenberg.BlockRepresentation
+✔ [2439/2468] Built Heisenberg.GridDeterminant
+✔ [2440/2468] Built Heisenberg.AbelianWeights
+✔ [2441/2471] Built Heisenberg.AbelianTrace
+✔ [2442/2472] Built Heisenberg.FiveLayersDiagonal
+⚠ [2445/2516] Built Heisenberg.CyclicEvaluation
+warning: ././././Heisenberg/CyclicEvaluation.lean:106:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [2858/2885] Built Heisenberg.BlockWeights
+✔ [2859/2885] Built Heisenberg.BoundaryData
+✔ [2860/2885] Built Heisenberg.FiveLayers
+✔ [2861/2885] Built Heisenberg.TraceNumerator
+✔ [2862/2885] Built Heisenberg.Residues
+✔ [2863/2885] Built Heisenberg.BlockSurjection
+✔ [2864/2885] Built Heisenberg.TopFromTrees
+✔ [2865/2885] Built Heisenberg.LargePrimes
+✔ [2866/2885] Built Heisenberg.AbelianWeak
+✔ [2867/2885] Built Heisenberg.Exponent
+✔ [2868/2885] Built Heisenberg.BlockInvolution
+✔ [2869/2885] Built Heisenberg.UniformTree
+✔ [2870/2885] Built Heisenberg.ConcreteBoundary
+✔ [2871/2885] Built Heisenberg.CentralGraph
+✔ [2872/2885] Built Heisenberg.AbelianQuotient
+✔ [2873/2885] Built Heisenberg.GraphRows
+✔ [2874/2885] Built Heisenberg.AbelianPerfect
+✔ [2875/2885] Built Heisenberg.GraphMiddle
+✔ [2876/2885] Built Heisenberg.CentralAdditive
+✔ [2877/2885] Built Heisenberg.MixedWeights
+✔ [2878/2885] Built Heisenberg.GraphAssembly
+✔ [2879/2885] Built Heisenberg.OrbitDescent
+⚠ [2880/2885] Built Heisenberg.WeightedResidue
+warning: ././././Heisenberg/WeightedResidue.lean:75:0: automatically included section variable(s) unused in theorem 'Heisenberg.CentralCharacter.Comparison.central_weight':
+  [CharZero K]
+  [IsDomain R]
+  [Algebra (ZMod p) k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] [IsDomain R] [Algebra (ZMod p) k] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2881/2885] Built Heisenberg.TraceBoundary
+warning: ././././Heisenberg/TraceBoundary.lean:22:0: automatically included section variable(s) unused in theorem 'Heisenberg.CentralCharacter.Comparison.nontrivial_root':
+  [CharZero K]
+  [Algebra (ZMod p) k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] [Algebra (ZMod p) k] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././Heisenberg/TraceBoundary.lean:26:0: automatically included section variable(s) unused in theorem 'Heisenberg.CentralCharacter.Comparison.integrality':
+  [IsDomain R]
+  [Algebra (ZMod p) k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDomain R] [Algebra (ZMod p) k] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2882/2885] Built Heisenberg.ComparisonExists
+✔ [2883/2885] Built Heisenberg.Main
+✔ [2884/2885] Built Heisenberg
+Build completed successfully.

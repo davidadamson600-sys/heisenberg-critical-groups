@@ -1,0 +1,35 @@
+$ lake env lean verification/Manuscript.lean
+'Manuscript.graph_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.matrix_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.group_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.exact_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.trees' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ lake env lean --run scripts/Dependencies.lean
+Heisenberg.spanning_tree_valuation
+  Axioms: [propext, Quot.sound, Classical.choice]
+  Uses Heisenberg.CyclicCertificates.tree_five
+  Uses Heisenberg.CyclicCertificates.tree_seven
+  Uses Heisenberg.CyclicCertificates.tree_nineteen_exceptional
+  Uses Heisenberg.tree_large
+  Uses Heisenberg.Kirchhoff.UndirectedTrees
+  Independent of Heisenberg.classification
+  Independent of Heisenberg.uniform_classification
+  Independent of Heisenberg.classification_ge_seven
+  Independent of Heisenberg.Five.classification
+  Independent of Heisenberg.Seven.classification
+  Independent of Heisenberg.Nineteen.exceptional_classification
+  Independent of Heisenberg.primary_order_formula
+  Independent of Heisenberg.primary_exponent
+  Independent of Heisenberg.GraphAssembly.classification_of_middle_data
+Heisenberg.classification
+  Axioms: [propext, Quot.sound, Classical.choice]
+  Uses Heisenberg.classification_ge_seven
+  Uses Heisenberg.Five.classification
+  Uses Heisenberg.CentralCharacter.exists_comparison
+  Uses Heisenberg.CentralRank.graph_realization
+  Uses Heisenberg.GraphAssembly.classification_of_middle_data
+  Uses Heisenberg.spanning_tree_valuation
+  Uses Heisenberg.reducedLaplacian
+All seven manuscript statements and both dependency checks passed.

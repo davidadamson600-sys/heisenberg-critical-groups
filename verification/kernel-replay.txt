@@ -1,0 +1,38 @@
+Checked 28 declarations in Heisenberg.NineteenTransferData
+Checked 49 declarations in Heisenberg.SevenLayersCert3
+Checked 45 declarations in Heisenberg.SevenLayersCert0
+Checked 49 declarations in Heisenberg.SevenLayersCert4
+Checked 45 declarations in Heisenberg.SevenLayersCert2
+Checked 626 declarations in Heisenberg.Abelian, Heisenberg.AbelianLattice, Heisenberg.BranchBounds, Heisenberg.CyclicGrid, Heisenberg.CyclotomicDescent, Heisenberg.FiveLayersRaw, Heisenberg.FourierCramer, Heisenberg.GridParameter, Heisenberg.GridResidue, Heisenberg.InvariantFactors, Heisenberg.Ladder, Heisenberg.Neighbors, Heisenberg.NineteenTransferDifference, Heisenberg.NineteenTransferRaw, Heisenberg.Oscillator, Heisenberg.Primary, Heisenberg.RankSurjection, Heisenberg.Residues, Heisenberg.ScaledGrid, Heisenberg.SevenLayersRaw, Heisenberg.Transfer
+Checked 7 declarations in Heisenberg.FiveLayersCert3
+Checked 7 declarations in Heisenberg.FiveLayersCert2
+Checked 7 declarations in Heisenberg.FiveLayersCert0
+Checked 360 declarations in Heisenberg.Annihilator, Heisenberg.CenteredBlock, Heisenberg.Connectivity, Heisenberg.DividedExp, Heisenberg.Fourier, Heisenberg.GraphCoords, Heisenberg.GridNodes, Heisenberg.IntegralSplitting, Heisenberg.JetEvaluation, Heisenberg.LadderPairing, Heisenberg.Moments, Heisenberg.Perturbation, Heisenberg.PrimaryOrder, Heisenberg.SpectralLattice, Heisenberg.Twist
+Checked 546 declarations in Heisenberg.AbelianResidue, Heisenberg.AbelianShift, Heisenberg.Arithmetic, Heisenberg.Certificates, Heisenberg.Filtration, Heisenberg.FiveLayersPacking, Heisenberg.FourierSums, Heisenberg.Graph, Heisenberg.GridAlgebra, Heisenberg.GridBase, Heisenberg.GridQuotients, Heisenberg.JetMinor, Heisenberg.Lattice, Heisenberg.NineteenTransferPacking, Heisenberg.NineteenTransferRing, Heisenberg.QuadraticField, Heisenberg.RankExtension, Heisenberg.SevenLayersPacking, Heisenberg.Splitting, Heisenberg.TorsionCounts, Heisenberg.TruncatedBCH, Heisenberg.WeightedElimination, Heisenberg.Weyl
+Checked 350 declarations in Heisenberg.AbelianDifference, Heisenberg.AbelianOrbit, Heisenberg.FiveLayersData, Heisenberg.GridEigen, Heisenberg.JetBridge, Heisenberg.MiddleLayer, Heisenberg.Nineteen, Heisenberg.NineteenTop, Heisenberg.ResidueTransfer, Heisenberg.SevenLayersData, Heisenberg.SplitBoundary, Heisenberg.TreeProduct
+Checked 230 declarations in Heisenberg.AbelianFourier, Heisenberg.AbelianMiddle, Heisenberg.CentralLattice, Heisenberg.FiveLayersCheck, Heisenberg.FiveLayersReduction, Heisenberg.GridOrders, Heisenberg.IntegralNumerator, Heisenberg.MatrixJet, Heisenberg.NineteenLayer, Heisenberg.ResidueDiagonal, Heisenberg.SevenLayersCheck, Heisenberg.SevenLayersReduction, Heisenberg.SplitMinor, Heisenberg.TreeFactors
+Checked 1588 declarations in Heisenberg.AbelianValuation, Heisenberg.CentralDifferences, Heisenberg.FilteredSymbol, Heisenberg.FiveData, Heisenberg.GraphOrder, Heisenberg.GreenLayer, Heisenberg.GridCenter, Heisenberg.GridPrecision, Heisenberg.HorizontalRank, Heisenberg.JetEquations, Heisenberg.NineteenData, Heisenberg.NineteenTransferEndpoints, Heisenberg.OperatorJet, Heisenberg.SevenData
+Checked 305 declarations in Heisenberg.BranchCoisotropy, Heisenberg.CyclotomicTrace, Heisenberg.FourierPairing, Heisenberg.GraphPresentation, Heisenberg.Green, Heisenberg.GridExponential, Heisenberg.NineteenTransferSlice0, Heisenberg.NineteenTransferSlice1, Heisenberg.NineteenTransferSlice2, Heisenberg.NineteenTransferSlice3, Heisenberg.NineteenTransferSlice4, Heisenberg.NonlinearPerturbation, Heisenberg.ScaledCoefficients
+Checked 187 declarations in Heisenberg.AbelianIntegral, Heisenberg.CyclicEvaluation, Heisenberg.FiveLayers, Heisenberg.GraphPairings, Heisenberg.GridInitial, Heisenberg.GridPolynomial, Heisenberg.GridTrace, Heisenberg.SevenLayers
+Checked 214 declarations in Heisenberg.AbelianSum, Heisenberg.CentralAdjugate, Heisenberg.CentralCharacter, Heisenberg.CentralIntegral, Heisenberg.FiveLayersSmith, Heisenberg.FiveLayersVerified, Heisenberg.GridGenerators, Heisenberg.JetDeterminant, Heisenberg.LastMultiplicity, Heisenberg.NineteenTransfer, Heisenberg.RamifiedOrder, Heisenberg.SevenLayersSmith, Heisenberg.SevenLayersVerified, Heisenberg.TreeValuation, Heisenberg.WeightedProfile
+Checked 86 declarations in Heisenberg.AbelianPairing
+Checked 205 declarations in Heisenberg.AbelianRank, Heisenberg.BlockDescent, Heisenberg.CentralRealization, Heisenberg.CentralTransfer, Heisenberg.FiveLayersDiagonal, Heisenberg.GridComparison, Heisenberg.GridSymbols, Heisenberg.SevenLayersDiagonal, Heisenberg.TraceDescent
+Checked 28 declarations in Heisenberg.AbelianBridge, Heisenberg.AbelianDescent, Heisenberg.AbelianGraphLift, Heisenberg.GridDescent, Heisenberg.TopFromTrees
+Checked 66 declarations in Heisenberg.AbelianPerfect, Heisenberg.BlockWeights, Heisenberg.BoundaryData, Heisenberg.Exponent, Heisenberg.GraphRows, Heisenberg.TraceNumerator
+Checked 40 declarations in Heisenberg.AbelianQuotient, Heisenberg.AbelianTrace, Heisenberg.AbelianWeights, Heisenberg.BlockRepresentation, Heisenberg.LargePrimes, Heisenberg.RelationDivides
+Checked 45 declarations in Heisenberg.BlockSurjection, Heisenberg.GraphMiddle, Heisenberg.UniformTree
+Checked 32 declarations in Heisenberg.BlockInvolution, Heisenberg.CentralAdditive, Heisenberg.GraphAssembly, Heisenberg.MixedWeights, Heisenberg.OrbitDescent
+Checked 29 declarations in Heisenberg.Main
+Checked 37 declarations in Heisenberg.CentralGraph, Heisenberg.ConcreteBoundary, Heisenberg.WeightedResidue
+Checked 10 declarations in Heisenberg.ComparisonExists, Heisenberg.TraceBoundary
+Checked 37 declarations in Heisenberg.AbelianOperators, Heisenberg.AbelianWeak, Heisenberg.GridDeterminant
+Checked 41 declarations in Heisenberg.TruncatedCosh
+Checked 14 declarations in Heisenberg.GridSeven
+Checked 415 declarations in Heisenberg.AbelianSymbol, Heisenberg.CentralRank, Heisenberg.EigenJet, Heisenberg.Five, Heisenberg.IntegralCoordinates, Heisenberg.IntegralLayers, Heisenberg.InversePairing, Heisenberg.Kirchhoff, Heisenberg.NineteenResidue, Heisenberg.NineteenTransferBridge, Heisenberg.PrimaryQuotient, Heisenberg.ResidueKernel, Heisenberg.Seven
+Checked 36 declarations in Heisenberg.CyclicCertificates
+Checked 5 declarations in Heisenberg.NineteenSlice0
+Checked 0 declarations in Heisenberg
+Checked 5 declarations in Heisenberg.NineteenSlice1
+Checked 5 declarations in Heisenberg.NineteenSlice2
+Checked 4 declarations in Heisenberg.NineteenSlice3
+Kernel replay completed successfully. 208 modules and 5783 declaration checks.
